@@ -1,3 +1,4 @@
+Delete<<<all this above in html,css,and js <<
 (function(){
 var b=document.querySelector('.burger'),n=document.querySelector('.nav');
 b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
